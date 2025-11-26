@@ -10,6 +10,7 @@ import UserRepos from '@/components/UserRepos';
 import { Search, Github, Loader2, AlertCircle } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
+import Link from 'next/link';
 
 interface HomeClientProps {
   accessToken?: string;
@@ -74,7 +75,7 @@ export default function HomeClient({ accessToken, authButton }: HomeClientProps)
                 <Github className="w-6 h-6 text-white" />
               </div>
               <div>
-                <h1 className="text-2xl font-bold text-foreground">RepoStruct</h1>
+                <h1 className="text-2xl font-bold text-foreground"><Link href="/">RepoStruct</Link></h1>
                 <p className="text-xs text-muted-foreground">Visualize GitHub Repositories</p>
               </div>
             </div>
